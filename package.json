@@ -1,0 +1,26 @@
+{
+  "name": "tackle-box",
+  "version": "1.0.0",
+  "description": "earning agentic workflows — Sandcastle, Docker, CI/CD",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CircleHooks/tackle-box.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/CircleHooks/tackle-box/issues"
+  },
+  "homepage": "https://github.com/CircleHooks/tackle-box#readme",
+  "devDependencies": {
+    "@ai-hero/sandcastle": "^0.5.8",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
